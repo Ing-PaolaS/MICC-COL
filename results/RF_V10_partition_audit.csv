@@ -1,0 +1,4 @@
+particion,filas,hogares
+Train,33825600,783
+Validation,8424000,195
+Test,14083200,326
